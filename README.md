@@ -17,6 +17,7 @@ Prompt listo para copiar: [`PROMPT-INICIO-IA.md`](PROMPT-INICIO-IA.md).
 - **Publicación fácil:** entregar ZIP listo para extraer y `PUBLICAR.bat` listo para doble clic. El usuario no debería abrir terminal, editar código, resolver conflictos ni copiar archivos manualmente.
 - **Píldora POPUPS:** usar el logo oficial de `assets/popups-logo.png`, poner la píldora al final de cada página pública del proyecto y enlazarla al [Portfolio POPUPS](https://somospopups.github.io/Portfolio/). No quitarla ni dejarla fuera de una nueva página.
 - **Links al cierre:** terminar cada respuesta con enlaces directos útiles: ZIP, repo, Settings de Pages, Actions/publicación, preview y URL pública, según aplique. No inventar un enlace de preview ni decir que algo está online hasta comprobarlo.
+- **Gratis primero:** usar opciones sin costo por defecto. Antes de incluir una opción paga, preguntar «¿Querés que busque una opción gratuita o evaluamos una de pago?» y esperar aprobación explícita. No activar billing ni cargos sin autorización.
 - **Seguridad:** nunca pedir, escribir o guardar tokens, contraseñas, cookies, claves privadas o secretos en el chat, BAT, ZIP o repo. La autenticación se hace en GitHub/Git Credential Manager.
 
 ## Archivos principales

@@ -9,6 +9,7 @@ Este es el procedimiento POPUPS para que la IA haga el trabajo técnico y el pro
 - Ejecutar tests, chequeos de sintaxis y validación visual/funcional disponibles.
 - Confirmar que la píldora POPUPS está al final de las páginas públicas modificadas.
 - No incluir secretos ni credenciales.
+- Mantener costo cero como opción predeterminada. Antes de añadir una API, hosting, dominio, integración o servicio de pago, preguntar «¿Querés que busque una opción gratuita o evaluamos una de pago?» y esperar aprobación expresa. No activar facturación.
 
 ## Caso A: repo existente, con `main` e historial
 

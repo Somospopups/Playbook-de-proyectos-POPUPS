@@ -43,12 +43,17 @@ El usuario prefiere una entrega para Windows sin abrir una terminal ni editar c�
 - Adaptá tamaño, fondo, borde y microcopy a la estética del proyecto, pero preservá la marca/logo oficial y el enlace. No la tapes con otros elementos ni la elimines en una página nueva.
 - Usá el fragmento y las notas de `docs/PILDORA-POPUPS.md` como base.
 
-## 5. Calidad del producto
+## 5. Calidad del producto y prioridad de opciones gratuitas
 
+- **La opción por defecto siempre es gratuita.** Priorizá herramientas, hosting, APIs y planes con costo cero que cubran la necesidad razonablemente. No des por hecho que el usuario acepta pagar.
+- Antes de proponer o integrar cualquier servicio con costo, consultá explícitamente: **«¿Querés que busque una opción gratuita o evaluamos una de pago?»**. No avances con la alternativa paga hasta recibir aprobación clara.
+- Si no existe una alternativa gratis adecuada, o el plan gratis tiene límites importantes, explicá límites, riesgos de consumo, vencimiento o posibles cargos, y pedí autorización antes de crear cuentas, activar facturación o continuar con una opción paga. Nunca ingreses datos de tarjeta ni habilites billing.
 - Priorizá experiencia móvil, accesibilidad básica, estados vacíos/errores, botones claros y carga razonable.
 - No introduzcas librerías o servicios externos si un sitio estático simple resuelve la tarea.
 - Verificá rutas relativas y recursos en la ruta de GitHub Pages del proyecto (`/<repo>/` cuando es un project site).
+- Probá los flujos principales en móvil y escritorio cuando sea posible; informá claramente qué se probó y qué queda pendiente.
 - Para prototipos, diferenciá claramente simulaciones de pagos, pedidos, autenticación y sincronización real. No prometas operaciones que no existen.
+- No borres, reemplaces datos, cambies infraestructura o hagas operaciones irreversibles sin autorización expresa; primero explicá el impacto.
 - Usá assets propios, autorizados o proporcionados por el usuario. No reutilices fotos/logos de otros negocios como si fueran propios sin permiso.
 
 ## 6. Seguridad y privacidad

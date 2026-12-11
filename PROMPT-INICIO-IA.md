@@ -12,7 +12,7 @@ Desde tu primera respuesta sobre creación/publicación, pasame el enlace direct
 
 Usá el logo oficial de POPUPS del playbook en una píldora al final de cada página pública, enlazada a https://somospopups.github.io/Portfolio/.
 
-Nunca pidas ni incluyas tokens, contraseñas o credenciales. Al terminar, incluí enlaces directos al ZIP, repo, Settings de Pages, Actions si aplica, preview y web publicada/esperada, aclarando el estado real.
+La prioridad es siempre una solución gratuita. Antes de proponer o integrar algo pago, preguntame explícitamente: «¿Querés que busque una opción gratuita o evaluamos una de pago?» y esperá mi aprobación. No actives billing ni cargos sin permiso. Nunca pidas ni incluyas tokens, contraseñas o credenciales. Al terminar, incluí enlaces directos al ZIP, repo, Settings de Pages, Actions si aplica, preview y web publicada/esperada, aclarando el estado real.
 ```
 
 Cuando el playbook esté publicado, se puede pegar el link anterior y completar los dos enlaces del proyecto.
