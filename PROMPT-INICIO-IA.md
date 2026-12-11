@@ -1,0 +1,18 @@
+# Prompt de inicio para copiar a una IA
+
+```text
+Antes de empezar, leé las instrucciones de nuestro playbook POPUPS:
+https://github.com/Somospopups/Playbook-de-proyectos-POPUPS
+
+Seguí `AGENTS.md`, `docs/FLUJO-ZIP-BAT.md` y `docs/PILDORA-POPUPS.md` completos. El repo del proyecto es: [PEGAR URL DEL REPO]. La web actual es: [PEGAR URL, si existe].
+
+Trabajá desde el estado más reciente del repo. Hacé el cambio completo, probalo y no me pidas abrir terminal ni editar archivos. Prepará una entrega ZIP + PUBLICAR.bat lista para doble clic, con el flujo correcto para repo nuevo o existente, según corresponda.
+
+Para GitHub Pages, priorizá el enlace directo a Settings del proyecto y la configuración Deploy from a branch → main → /(root) → Save cuando sea un sitio estático. Si el repo está vacío, explicá que primero hay que subir el commit inicial y luego configurar Pages. No afirmes que está online sin comprobarlo.
+
+Usá el logo oficial de POPUPS del playbook en una píldora al final de cada página pública, enlazada a https://somospopups.github.io/Portfolio/.
+
+Nunca pidas ni incluyas tokens, contraseñas o credenciales. Al terminar, incluí enlaces directos al ZIP, repo, Settings de Pages, Actions si aplica, preview y web publicada/esperada, aclarando el estado real.
+```
+
+Cuando el playbook esté publicado, se puede pegar el link anterior y completar los dos enlaces del proyecto.
