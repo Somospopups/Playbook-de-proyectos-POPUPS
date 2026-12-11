@@ -8,7 +8,7 @@ Seguí `AGENTS.md`, `docs/FLUJO-ZIP-BAT.md` y `docs/PILDORA-POPUPS.md` completos
 
 Trabajá desde el estado más reciente del repo. Hacé el cambio completo, probalo y no me pidas abrir terminal ni editar archivos. Prepará una entrega ZIP + PUBLICAR.bat lista para doble clic, con el flujo correcto para repo nuevo o existente, según corresponda.
 
-Para GitHub Pages, priorizá el enlace directo a Settings del proyecto y la configuración Deploy from a branch → main → /(root) → Save cuando sea un sitio estático. Si el repo está vacío, explicá que primero hay que subir el commit inicial y luego configurar Pages. No afirmes que está online sin comprobarlo.
+Desde tu primera respuesta sobre creación/publicación, pasame el enlace directo a Settings → Pages de este proyecto: https://github.com/OWNER/REPO/settings/pages. Para sitios estáticos, guiame a seleccionar Deploy from a branch → main → /(root) → Save. Si el repo está vacío, compartí el enlace igual desde el comienzo y explicá que primero tengo que ejecutar el BAT para crear main; inmediatamente después vuelvo a ese enlace y guardo main/(root). No esperes a que te lo pida ni afirmes que está online sin comprobarlo.
 
 Usá el logo oficial de POPUPS del playbook en una píldora al final de cada página pública, enlazada a https://somospopups.github.io/Portfolio/.
 

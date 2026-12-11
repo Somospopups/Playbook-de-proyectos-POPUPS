@@ -12,13 +12,12 @@ Estas instrucciones aplican a cualquier IA o agente que trabaje en un proyecto P
 
 ## 2. Prioridad de GitHub Pages y Settings
 
-Para cualquier proyecto con sitio estático o frontend publicable en Pages:
+Para cualquier proyecto nuevo con sitio estático o frontend publicable en Pages:
 
-- **Primera opción:** facilitar el enlace directo a Settings de Pages del repo:
-  `https://github.com/OWNER/REPO/settings/pages`
-- Guiar primero hacia la configuración de la captura de POPUPS: **Build and deployment → Source: Deploy from a branch → Branch: `main` → Folder: `/(root)` → Save**.
+- **Obligatorio desde la primera respuesta sobre creación/publicación:** entregar el enlace directo a Settings de Pages del repo (`https://github.com/OWNER/REPO/settings/pages`) y decir qué seleccionar. No esperar a que el usuario lo pida ni dejarlo para una respuesta posterior.
+- La configuración preferida de POPUPS es: **Build and deployment → Source: Deploy from a branch → Branch: `main` → Folder: `/(root)` → Save**. El `PUBLICAR.bat` debe dejar `index.html` y recursos en la raíz para que esta opción funcione.
+- **Secuencia para repo vacío:** compartir el enlace de Settings y la instrucción desde el comienzo; explicar que la rama no aparecerá hasta subir el commit inicial. El usuario ejecuta el BAT para crear `main`; luego abre el mismo enlace de Settings, elige `main` y `/(root)`, pulsa Save y recién entonces Pages publica el sitio.
 - Si el proyecto compila un artefacto que no vive en la raíz, explicar antes por qué esa configuración no corresponde y proponer la alternativa apropiada. No mandar automáticamente a GitHub Actions para una página estática simple.
-- Un repo vacío no permite seleccionar todavía la rama: subir primero el commit inicial; luego volver a Settings → Pages y seleccionar `main` y `/(root)`.
 - No afirmar que el sitio está online porque el código se subió. Verificar la configuración, el estado de Actions si aplica y abrir la URL pública. Si hay un 404 o fallo, diagnosticarlo desde el estado real.
 - No habilitar ni cambiar settings con una cuenta ajena. Guiar al propietario con el enlace exacto cuando se requiera autenticación.
 

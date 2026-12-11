@@ -37,13 +37,17 @@ No usar `git push --force` para publicar una entrega normal.
 
 ## Caso B: repo nuevo/vacío
 
-Un repo vacío no tiene commit padre y no admite el flujo de bundle normal. Preparar un ZIP de bootstrap con el contenido inicial del sitio y un `PUBLICAR.bat` específico que:
+Un repo vacío no tiene commit padre y no admite el flujo de bundle normal. Preparar un ZIP de bootstrap con el contenido inicial del sitio y un `PUBLICAR.bat` específico. **En la primera respuesta sobre ese proyecto, incluir ya el enlace directo de Pages** (`https://github.com/OWNER/REPO/settings/pages`) y avisar que se usará apenas exista `main`.
+
+El BAT:
 
 1. Clona el repo vacío.
 2. Crea/cambia la rama local a `main`.
 3. Copia el contenido incluido en el ZIP a la raíz del clon.
 4. Hace el commit inicial y `git push -u origin main`.
 5. No pide token: usa Git Credential Manager.
+
+Inmediatamente después del primer push, el propietario abre el enlace de Settings que recibió desde la primera respuesta y elige `main`/`(root)`.
 
 Si el repo remoto ya tiene contenido al ejecutar el BAT, trabajar desde ese clon y no reemplazar ni borrar archivos desconocidos.
 
@@ -67,12 +71,12 @@ Usarlo cuando el proyecto necesite compilarse (por ejemplo, framework con build)
 
 ## Qué hace el propietario
 
-1. Descarga el ZIP desde el enlace que la IA da al final.
-2. Extrae el ZIP completo.
+1. Desde la **primera respuesta**, recibe el enlace directo a Settings → Pages y sabe qué valor seleccionar.
+2. Descarga el ZIP desde el enlace que la IA da al final y lo extrae.
 3. Hace doble clic en `PUBLICAR.bat`.
 4. Autoriza GitHub en el navegador si se abre.
-5. Si corresponde, abre el link directo a Settings → Pages que la IA incluyó y elige la configuración indicada.
-6. Abre el link directo a Actions/Pages y al sitio para confirmar la publicación.
+5. En el caso de sitio estático, abre el enlace de Settings que ya recibió, elige **Deploy from a branch → `main` → `/(root)` → Save**.
+6. Abre el enlace directo al sitio para confirmar que Pages ya lo publicó; si hay workflow, revisa Actions.
 
 El propietario no debe abrir terminal, editar scripts, crear commits manuales, copiar código o resolver conflictos Git.
 
