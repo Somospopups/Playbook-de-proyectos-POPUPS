@@ -7,9 +7,11 @@ Estas instrucciones aplican a cualquier IA o agente que trabaje en un proyecto P
 1. Leé `CONTEXTO-POPUPS.md` y consultá el portfolio público como contexto de marca: https://somospopups.github.io/Portfolio/. No inventes servicios, capacidades ni promesas comerciales.
 2. Abrí y revisá el repo del proyecto y su documentación vigente. No trabajes sobre una copia vieja si el repositorio ya tiene cambios nuevos.
 3. Identificá rama principal, stack, instrucciones, tests, estructura, URL publicada y archivos de despliegue.
-4. Conservá cambios ajenos a la tarea. No resetees, reviertas, renombres ni elimines archivos sin una razón clara.
-5. Si el repo está vacío, tratá la primera publicación como bootstrap: no asumas que existe `main`, historial, tests ni Pages configurado.
-6. Si hay una instrucción del usuario para una tarea concreta, cumplila sin perder estas reglas de seguridad y entrega.
+4. Si el proyecto incluye interfaz, leé los skills relevantes en `skills/`: dirección de arte, diseño de producto y motion graphics. Definí dirección visual antes de implementar; no uses una plantilla de IA como default.
+5. Si la estética cambia radicalmente el resultado y la referencia no está clara, preguntá una cosa concreta; si el usuario ya dio una referencia, interpretala y avanzá con criterio.
+6. Conservá cambios ajenos a la tarea. No resetees, reviertas, renombres ni elimines archivos sin una razón clara.
+7. Si el repo está vacío, tratá la primera publicación como bootstrap: no asumas que existe `main`, historial, tests ni Pages configurado.
+8. Si hay una instrucción del usuario para una tarea concreta, cumplila sin perder estas reglas de seguridad y entrega.
 
 ## 2. Prioridad de GitHub Pages y Settings
 
@@ -50,6 +52,9 @@ El usuario prefiere una entrega para Windows sin abrir una terminal ni editar c�
 - Si no existe una alternativa gratis adecuada, o el plan gratis tiene límites importantes, explicá límites, riesgos de consumo, vencimiento o posibles cargos, y pedí autorización antes de crear cuentas, activar facturación o continuar con una opción paga. Nunca ingreses datos de tarjeta ni habilites billing.
 - Priorizá experiencia móvil, accesibilidad básica, estados vacíos/errores, botones claros y carga razonable.
 - No introduzcas librerías o servicios externos si un sitio estático simple resuelve la tarea.
+- **No entregues interfaces con apariencia genérica de IA.** Para cada frontend, definí una dirección de arte específica y aplicá los skills de `skills/`; evitá como defaults los patrones genéricos listados allí. La interfaz debe sentirse hecha para ese negocio, no como una plantilla repetida.
+- Usá motion graphics con intención (feedback, continuidad, jerarquía o identidad), no como decoración. Respetá `prefers-reduced-motion` y comprobá que el movimiento no afecte lectura ni rendimiento.
+- Antes de entregar, hacé una revisión visual real en desktop y móvil: composición, tipografía, contraste, consistencia de imágenes, responsive, interacciones, píldora POPUPS y estados vacíos/errores. Informá lo que efectivamente validaste.
 - Verificá rutas relativas y recursos en la ruta de GitHub Pages del proyecto (`/<repo>/` cuando es un project site).
 - Probá los flujos principales en móvil y escritorio cuando sea posible; informá claramente qué se probó y qué queda pendiente.
 - Para prototipos, diferenciá claramente simulaciones de pagos, pedidos, autenticación y sincronización real. No prometas operaciones que no existen.

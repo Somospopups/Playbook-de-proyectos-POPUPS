@@ -4,7 +4,7 @@
 Antes de empezar, leé las instrucciones de nuestro playbook POPUPS:
 https://github.com/Somospopups/Playbook-de-proyectos-POPUPS
 
-Seguí `AGENTS.md`, `CONTEXTO-POPUPS.md`, `docs/FLUJO-ZIP-BAT.md` y `docs/PILDORA-POPUPS.md` completos. Leé el portfolio para entender qué hace POPUPS: https://somospopups.github.io/Portfolio/. El repo del proyecto es: [PEGAR URL DEL REPO]. La web actual es: [PEGAR URL, si existe].
+Seguí `AGENTS.md`, `CONTEXTO-POPUPS.md`, `docs/FLUJO-ZIP-BAT.md` y `docs/PILDORA-POPUPS.md` completos. Si hay interfaz, leé los skills de `skills/` (dirección de arte, diseño de producto y motion graphics) antes de implementarla: no quiero una apariencia genérica de IA, sino diseño y animación intencionales para este producto. Leé el portfolio para entender qué hace POPUPS: https://somospopups.github.io/Portfolio/. El repo del proyecto es: [PEGAR URL DEL REPO]. La web actual es: [PEGAR URL, si existe].
 
 Trabajá desde el estado más reciente del repo. Hacé el cambio completo, probalo y no me pidas abrir terminal ni editar archivos. Prepará una entrega ZIP + PUBLICAR.bat lista para doble clic, con el flujo correcto para repo nuevo o existente, según corresponda.
 

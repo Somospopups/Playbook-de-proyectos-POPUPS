@@ -7,6 +7,7 @@ Este es el procedimiento POPUPS para que la IA haga el trabajo técnico y el pro
 - Revisar el repo destino y su rama `main` actual; confirmar qué está publicado y si el repo está vacío.
 - Hacer el cambio desde la versión más reciente y conservar modificaciones existentes.
 - Ejecutar tests, chequeos de sintaxis y validación visual/funcional disponibles.
+- Para cambios de interfaz, aplicar `skills/` y hacer auditoría visual de desktop y móvil: dirección de arte específica (no genérica de IA), jerarquía, contraste, motion con intención y `prefers-reduced-motion`, assets consistentes, estados y píldora POPUPS.
 - Confirmar que la píldora POPUPS está al final de las páginas públicas modificadas.
 - No incluir secretos ni credenciales.
 - Mantener costo cero como opción predeterminada. Antes de añadir una API, hosting, dominio, integración o servicio de pago, preguntar «¿Querés que busque una opción gratuita o evaluamos una de pago?» y esperar aprobación expresa. No activar facturación.

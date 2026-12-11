@@ -24,6 +24,7 @@ Prompt listo para copiar: [`PROMPT-INICIO-IA.md`](PROMPT-INICIO-IA.md).
 
 - [`AGENTS.md`](AGENTS.md): instrucciones obligatorias para las IAs/agentes.
 - [`CONTEXTO-POPUPS.md`](CONTEXTO-POPUPS.md): perfil de la empresa, valores y portfolio público.
+- `skills/`: dirección de arte, diseño de producto y motion graphics para evitar interfaces genéricas y elevar cada entrega.
 - [`docs/FLUJO-ZIP-BAT.md`](docs/FLUJO-ZIP-BAT.md): procedimiento de publicación y configuración de Pages.
 - [`docs/PILDORA-POPUPS.md`](docs/PILDORA-POPUPS.md): uso del logo y componente de crédito.
 - [`PROMPT-INICIO-IA.md`](PROMPT-INICIO-IA.md): texto para pegar al empezar un proyecto.
