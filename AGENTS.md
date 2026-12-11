@@ -4,11 +4,12 @@ Estas instrucciones aplican a cualquier IA o agente que trabaje en un proyecto P
 
 ## 1. Entender antes de modificar
 
-1. Abrí y revisá el repo del proyecto y su documentación vigente. No trabajes sobre una copia vieja si el repositorio ya tiene cambios nuevos.
-2. Identificá rama principal, stack, instrucciones, tests, estructura, URL publicada y archivos de despliegue.
-3. Conservá cambios ajenos a la tarea. No resetees, reviertas, renombres ni elimines archivos sin una razón clara.
-4. Si el repo está vacío, tratá la primera publicación como bootstrap: no asumas que existe `main`, historial, tests ni Pages configurado.
-5. Si hay una instrucción del usuario para una tarea concreta, cumplila sin perder estas reglas de seguridad y entrega.
+1. Leé `CONTEXTO-POPUPS.md` y consultá el portfolio público como contexto de marca: https://somospopups.github.io/Portfolio/. No inventes servicios, capacidades ni promesas comerciales.
+2. Abrí y revisá el repo del proyecto y su documentación vigente. No trabajes sobre una copia vieja si el repositorio ya tiene cambios nuevos.
+3. Identificá rama principal, stack, instrucciones, tests, estructura, URL publicada y archivos de despliegue.
+4. Conservá cambios ajenos a la tarea. No resetees, reviertas, renombres ni elimines archivos sin una razón clara.
+5. Si el repo está vacío, tratá la primera publicación como bootstrap: no asumas que existe `main`, historial, tests ni Pages configurado.
+6. Si hay una instrucción del usuario para una tarea concreta, cumplila sin perder estas reglas de seguridad y entrega.
 
 ## 2. Prioridad de GitHub Pages y Settings
 
